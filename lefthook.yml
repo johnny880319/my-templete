@@ -24,7 +24,7 @@ pre-commit:
     rust-lint-format:
       root: "rust-codebase/"
       glob: "**/*.rs"
-      run: cargo fmt && cargo clippy --fix --allow-dirty --allow-staged && cargo clippy
+      run: cargo fmt && cargo clippy --fix --allow-dirty --allow-staged && cargo clippy -- -D warnings
       stage_fixed: true
 
     # typescript
